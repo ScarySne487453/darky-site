@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="DARKY — digital creator, editor and developer.">
+  <title>DARKY — 1000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top">D<span>/</span>K</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">ABOUT</a><a href="#links">LINKS</a><a href="#contact">CONTACT</a>
+    </nav>
+    <span class="status"><i></i> ONLINE</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-meta mono"><span>PERSONAL ARCHIVE / 001</span><span>東京喰種</span></div>
+      <div class="hero-title"><span class="outline">DARK</span><span class="solid">Y<span class="red">.</span></span></div>
+      <p class="hero-sub mono">CREATOR&nbsp; / &nbsp;EDITOR&nbsp; / &nbsp;DEVELOPER</p>
+      <div class="hero-art-wrap">
+        <div class="art-label mono"><span>SUBJECT_001</span><span>KEN KANEKI</span></div>
+        <div id="portrait" class="portrait" role="img" aria-label="Animated ASCII portrait inspired by Ken Kaneki"></div>
+        <div class="art-bottom mono"><span>東京喰種 — RE</span><span>1000 / ONE-EYED KING</span></div>
+      </div>
+      <div class="hero-foot mono"><span>SCROLL TO DESCEND</span><span class="scroll-line"></span><span>EST. 2026</span></div>
+    </section>
+
+    <section class="counter-section">
+      <div class="counter-label mono">THE NUMBER THAT STARTED IT ALL</div>
+      <div class="counter"><span id="counter">1000</span><span class="counter-mark">+</span></div>
+      <p class="counter-caption mono">KANEKI · 1000 — A SYMBOL, NOT A LIMIT.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-index mono">01 / PROFILE</div>
+      <div class="about-grid">
+        <div><p class="eyebrow mono">WHO IS DARKY?</p><h2>MADE IN THE<br><span class="muted">DARK.</span></h2></div>
+        <div class="terminal">
+          <div class="terminal-head"><span class="dots"><i></i><i></i><i></i></span><span class="mono">about_me.txt</span><span class="mono">—</span></div>
+          <div class="terminal-body mono">
+            <p><span class="line-no">01</span> <span class="syntax">const</span> person = {</p>
+            <p><span class="line-no">02</span> &nbsp; name: <span class="string">"Darky"</span>,</p>
+            <p><span class="line-no">03</span> &nbsp; focus: [<span class="string">"editing"</span>, <span class="string">"design"</span>,</p>
+            <p><span class="line-no">04</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="string">"development"</span>],</p>
+            <p><span class="line-no">05</span> &nbsp; mindset: <span class="string">"always improving"</span>,</p>
+            <p><span class="line-no">06</span> &nbsp; affiliation: <span class="string">"Sacrifices"</span></p>
+            <p><span class="line-no">07</span> };</p>
+            <p class="terminal-cursor"><span class="line-no">08</span> <span class="syntax">await</span> buildSomethingGreat();<b>_</b></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="code-section section">
+      <div class="section-index mono">02 / LIVE PROCESS</div>
+      <div class="code-heading"><h2>EVERY FRAME.<br><span class="muted">A PURPOSE.</span></h2><p class="mono">THE PORTRAIT IS DRAWN LIVE<br>USING CODE — NOT AN IMAGE.</p></div>
+      <div class="editor">
+        <div class="editor-top"><div class="editor-tabs"><span class="tab active">◈ kaneki.js</span><span class="tab">style.css</span></div><div class="editor-controls mono">● ● ●</div></div>
+        <div class="editor-main">
+          <div class="editor-gutter mono" id="lineNumbers">01<br>02<br>03<br>04<br>05<br>06<br>07<br>08<br>09<br>10<br>11<br>12</div>
+          <pre class="editor-code mono" id="codeLines" aria-label="Live animation source"><code><span>const subject = "KANEKI";</span>
+<span>const state = "awakening";</span>
+<span>function renderPortrait(frame) {</span>
+<span>  const shadow = calculateDepth(frame);</span>
+<span>  const eye = revealTheGhoul(shadow);</span>
+<span>  return drawWithGlyphs(eye);</span>
+<span>}</span>
+<span>requestAnimationFrame(renderPortrait);</span>
+<span>// the mask hides nothing.</span>
+<span>if (willpower &gt; fear) {</span>
+<span>  state = "one_eyed_king";</span>
+<span>}</span>
+<span>renderPortrait(performance.now());</span></code></pre>
+        </div>
+        <div class="editor-foot mono"><span><i class="live-dot"></i> LIVE PREVIEW</span><span id="phaseLabel">PHASE: AWAKENING</span><span>UTF-8</span></div>
+      </div>
+    </section>
+
+    <section class="links-section section" id="links">
+      <div class="section-index mono">03 / ELSEWHERE</div>
+      <div class="links-head"><h2>FIND<br><span class="muted">ME.</span></h2><p class="mono">THE REST OF THE STORY<br>HAPPENS ELSEWHERE.</p></div>
+      <div class="link-list">
+        <a href="https://youtube.com/" target="_blank" rel="noreferrer"><span class="mono">01</span><strong>YOUTUBE</strong><span class="link-note mono">VIDEOS / EDITS</span><span class="arrow">↗</span></a>
+        <a href="https://discord.com/" target="_blank" rel="noreferrer"><span class="mono">02</span><strong>DISCORD</strong><span class="link-note mono">COMMUNITY</span><span class="arrow">↗</span></a>
+        <a href="https://github.com/ScarySne487453" target="_blank" rel="noreferrer"><span class="mono">03</span><strong>GITHUB</strong><span class="link-note mono">CODE / PROJECTS</span><span class="arrow">↗</span></a>
+        <a href="https://instagram.com/" target="_blank" rel="noreferrer"><span class="mono">04</span><strong>INSTAGRAM</strong><span class="link-note mono">FRAGMENTS</span><span class="arrow">↗</span></a>
+      </div>
+      <p class="edit-hint mono">EDIT THE URLS IN <b>index.html</b> TO ADD YOUR OWN PROFILES.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-index mono">04 / END TRANSMISSION</div>
+      <p class="eyebrow mono">STILL HERE?</p>
+      <h2>THEN LET'S<br><span class="red">CREATE.</span></h2>
+      <a class="contact-link mono" href="mailto:hello@darky.dev">GET IN TOUCH <span>↗</span></a>
+    </section>
+  </main>
+  <footer class="footer mono"><a href="#top">D/K</a><span>BUILT FROM NOTHING. 2026.</span><span>東京喰種</span></footer>
+</body>
+</html>
